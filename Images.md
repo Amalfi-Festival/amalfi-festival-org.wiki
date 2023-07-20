@@ -21,13 +21,6 @@ Online tool to resize images: https://redketchup.io/image-resizer
 
 Make sure the image's pixel dimensions and file size are appropriate.
 
-1. **Finder.** Select the file
-
-1. **Preview.**
-
-1. **Website.**
-
-
 ### Check file size
 
 1. There are many ways to check the file size. Below are two options.
@@ -81,3 +74,11 @@ Make sure the image's pixel dimensions and file size are appropriate.
 1. If the pixel dimensions are too large, [resize it](). If you are creating a thumbnail from a headshot, follow the same steps.
 
 ## How do I resize an image, or create a thumbnail from a headshot?
+
+If you are familiar with Preview on macOS, or Photoshop, feel free to use those programs to create the web-ready headshot, thumbnail, or visual portfolio image. You can also use online tools such as RedKetchup to do the image resizing. The following steps go through this process since it is readily available on the web and requires no app installation.
+
+1. In your favorite web browser go to [RedKetchup](https://redketchup.io/image-resizer).
+
+2. Follow the instructions to upload the image.
+
+3. 
