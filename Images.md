@@ -81,4 +81,42 @@ If you are familiar with Preview on macOS, or Photoshop, feel free to use those 
 
 2. Follow the instructions to upload the image.
 
-3. 
+3. It's best to make the web-ready headshot first, then the thumbnail. The instructions below assume this workflow.
+
+### Create the web-ready headshot
+
+1. If the size of the image is less than 350 KB, you can use the original image instead, and do not need to execute the rest of the steps here.
+
+1. Scroll down and make sure the following properties have the right parameters assigned:
+
+    * Aspect Ratio: Free-form
+    * Resize Dimensions:
+        - If Height > Width, type "1000". Width will be calculated automatically.
+        - If Width > Height, type "750". Height will be calculated automatically.
+    * Resample: Magic Kernel
+    * Export As: "JPG - JPEG Image"
+    * File Name: "-headshot"
+
+1. Click "Download"
+
+1. A preview is shown. In the upper left corner click "Download" (again). The download starts.
+
+1. In the upper left corner click the back arrow. Move on to creating the thumbnail.
+
+### Create the thumbnail
+
+1. Set the Aspect Ratio to Square.
+
+2. A preview of the thumbnail shows a selection rectangle in the shape of a square. Adjust the selection rectangle it so that the head takes up about a quarter of the square's area, and the shoulders are included. Even if you drag the handles to that the selection doesn't look like a square, the website snaps the selection to be square.
+
+3. In the Resize Image section look at Resize Dimensions. If the dimensions listed are less than 300 x 300, move on to the next step. Otherwise, set the Width to "300". Height will follow suit.
+
+4. Make sure the following properties have the right parameters assigned:
+
+    * Resample: Magic Kernel
+    * Export As: "JPG - JPEG Image"
+    * File Name: "-thumbnail"
+
+1. Click "Download"
+
+1. A preview is shown. In the upper left corner click "Download" (again). The download starts.
