@@ -1,0 +1,83 @@
+Images used on the site need to have a few characteristics:
+
+1.. **They need to be an appropriate file size.** The largest image files served on this website should be no more than 500 kilobytes (KB), and most of them have even smaller limits. Professional headshots can get up to several megabytes (MB). This is a problem especially for users on spotty WiFi networks or on limited data plans on their phones. Users expect web pages to load quickly, and including images with large file size can contribute to slow load times, especially if there are many of them on a page. (An example on this website is whenever you are showing a list of faculty, or a visual portfolio.)
+2. **They need to have appropriate pixel dimensions.** Images that come from a digital camera, or professional headshots, often have really large pixel dimensions (~ 3000 x 2000 pixels). While this is appropriate for print, this is way more than is needed for display on a phone or laptop.
+
+Every image that is included the site must be checked for these.
+
+# Quick Guide
+
+|Item|Location|Recommended dimensions|Recommended file size|
+|-|-|-|:-:|
+|Headshot of a person|```assets/people/[person-slug]/-headshot.jpg```|If height is longer: 1000px<br/>If width is longer: 750px|300KB max|
+|Thumbnail of person's headshot|```assets/people/[person-slug]/-thumbnail.jpg```|300px x 300px|40KB max|
+|Folder for images of faculty's visual portfolio|```assets/people/[person-slug]/```|For each image: 2000px max for width or height|500KB max|
+
+Online tool to resize images: https://redketchup.io/image-resizer
+
+# Help me!
+
+## How do I check if the image is appropriate for use on the website?
+
+Make sure the image's pixel dimensions and file size are appropriate.
+
+1. **Finder.** Select the file
+
+1. **Preview.**
+
+1. **Website.**
+
+
+### Check file size
+
+1. There are many ways to check the file size. Below are two options.
+
+    1. On Mac, use **Finder**.
+
+        <img width="175" alt="Screenshot 2023-07-20 at 9 34 27 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/9fb14f8a-863b-4684-86ab-e5c208943037">
+
+        *. *Select the image file* in Finder. The size is listed:
+
+            <img width="947" alt="Screenshot 2023-07-20 at 9 37 06 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/611c3f34-e613-4c70-93f8-b5797d099d20">
+            <img width="947" alt="Screenshot 2023-07-20 at 9 37 46 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/df11e7b2-7ba6-4c01-821b-8b7fc9c87c91">
+
+    1. Load it into a **website** that can show you that info. I recommend [RedKetchup](https://redketchup.io/image-resizer), which also happens to be the tool we'll use to resize images.
+
+        <img width="1036" alt="Screenshot 2023-07-20 at 10 16 19 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/be489b6d-867f-4e5c-bac1-648a1878efbe">
+
+1. *Compare* that size with the table listed above.
+
+    * If the image is a headshot, it should be no larger than 300 KB.
+    * If the image is for a faculty's visual portfolio, it should be no larger than 500 KB.
+
+1. If the file size is too large, [resize it]().
+
+### Check pixel dimensions
+
+1. There are many ways to check pixel dimensions. Below are three options:
+
+    1. On Mac, **Finder** will sometimes show the pixel dimensions:
+
+        <img width="715" alt="Screenshot 2023-07-20 at 10 04 41 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/43efa21d-7a6d-4a77-b259-263a413bae2f">
+
+    1. If it is not listed there, you can open it in **Preview**.
+
+        <img width="121" alt="Screenshot 2023-07-20 at 10 05 25 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/9498c86a-01fb-48d9-a565-cf3a23dd9978">
+
+        * Select the menu item or click the (i) icon in the toolbar to show the info pane:
+
+            <img width="924" alt="Screenshot 2023-07-20 at 10 06 45 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/c9c4de12-60a5-400b-b43a-14d06c2d4191">
+
+    1. Another option is to load it into a **website** that can show you that info. I recommend [RedKetchup](https://redketchup.io/image-resizer), which also happens to be the tool we'll use to resize images.
+
+        <img width="1036" alt="Screenshot 2023-07-20 at 10 16 19 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/be489b6d-867f-4e5c-bac1-648a1878efbe">
+
+1. *Compare* that size with the table listed above.
+
+    * If the image is a headshot, determine whether the width or the height has the larger pixel dimension. If the height is larger, it should be no larger than 1000 pixels. If the width is longer, it should be no larger than 750 pixels.
+    * If you are creating a thumbnail from a headshot, the headshot image is very likely larger than 300 x 300. If it isn't, consider asking the person for a higher-quality headshot.
+    * If the image is for a faculty's visual portfolio, neither width nor height should be larger than 2000 pixels.
+
+1. If the pixel dimensions are too large, [resize it](). If you are creating a thumbnail from a headshot, follow the same steps.
+
+## How do I resize an image, or create a thumbnail from a headshot?
