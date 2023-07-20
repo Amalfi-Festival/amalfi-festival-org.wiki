@@ -39,19 +39,19 @@ The website understands that a person is either a member of **faculty** or **sta
 
     > ```assets/people/Jacqueline-du-Pre/```
 
-1. Headshot: The headshot image is used on the person's bio page.
+1. The **headshot image** is used on the person's bio page. Add it to the folder:
 
     1. Make sure the headshot image is *[properly sized](#adjusting-images).*
 
-    1. *Move the image file* to the folder, and *rename it to ```-headshot.jpg```.* (Be sure to include the hyphen as a prefix)
+    1. *Move the image file* to the folder, and *rename it* to ```-headshot.jpg```. (Be sure to include the hyphen as a prefix)
 
         > ```assets/people/Jacqueline-du-Pre/-headshot.jpg```
 
-1. Thumbnail: The thumbnail image is a smaller version of a person's headshot image. They are used whenever they are mentioned elsewhere on the website.
+1. The **thumbnail image** is a smaller version of a person's headshot image. They are used whenever they are mentioned elsewhere on the website. Add it to the folder:
 
     1. *[Create one](#adjusting-images)* from their headshot image.
 
-    1. *Move the image file* to the folder, and *rename it to ```-thumbnail.jpg```.* (Be sure to include the hyphen as a prefix)
+    1. *Move the image file* to the folder, and *rename it* to ```-thumbnail.jpg```. (Be sure to include the hyphen as a prefix)
 
         > ```assets/people/Jacqueline-du-Pre/-thumbnail.jpg```
 
