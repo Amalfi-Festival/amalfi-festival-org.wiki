@@ -16,7 +16,7 @@ The website knows people as either **faculty** or **staff**. Faculty members can
 ## Where do I add people to the festival?
 
 1. Add the person as a new member of the [faculty](#how-do-i-add-a-new-member-of-the-faculty) or [staff](#how-do-i-add-a-new-person-to-the-staff).
-2. Link that person to a [festival program][#how-do-i-link-a-faculty-to-a-festival-program) or the [staff page](#how-do-i-link-a-faculty-to-the-staff-page).
+2. Link that person to a [festival program](#how-do-i-link-a-faculty-to-a-festival-program) or the [staff page](#how-do-i-link-a-faculty-to-the-staff-page).
 
 ## How do I add a new member of the faculty?
 
