@@ -1,0 +1,108 @@
+
+The website knows people as either **faculty** or **staff**. Faculty members can be staff.
+
+# Quick Guide
+
+|Item|Location|
+|-|-|
+|Faculty member|```_faculty/```|
+|Staff member|```_data/staff.yaml```|
+|Headshots of people|```assets/people/```|
+|Headshots of faculty with visual portfolios|```assets/people/[faculty-slug]/```|
+|Images for visual portfolios|```assets/people/[faculty-slug]/```|
+
+# Help me!
+
+## Where do I add people to the festival?
+
+This is a two-step process:
+
+1. Add the person as a new member of the [faculty] or [staff].
+2. Link that person to a [festival program] or the [staff page].
+
+## How do I add a new member of the faculty?
+
+1. First, *determine the* **faculty slug**, which is how they are referenced elsewhere on the site. To do this:
+
+    |Rule|Example|
+    |-|-|
+    |Start with the full person's name, using proper capitalization.|```Jacqueline du Pré```|
+    |Remove accents.| → ```Jacqueline du Pre```|
+    |Replace all spaces with hyphens.| → ```Jacqueline-du-Pre``` |
+
+1. Either *make a copy* of ```_faculty/_template.md``` or another faculty's file in a similar program. For example, if the new faculty is in the piano program, copy an existing piano faculty's file.
+
+1. *Rename the file* with the faculty slug. Make sure it ends with the ```.md``` extension.
+
+    > ```_faculty/Jacqueline-du-Pre.md```
+
+1. *Edit and replace all of the relevant fields.* For more information look at ```_faculty/template.md```. Some fields reference images, discussed below.
+1. *Create a new folder* inside ```assets/people/``` named with the faculty slug.
+
+    > ```assets/people/Jacqueline-du-Pre/```
+
+1. Headshot: The headshot image is used on the person's bio page.
+
+    1. Make sure the headshot image is *[properly sized](#adjusting-images).*
+
+    1. *Move the image file* to the folder, and *rename it to ```-headshot.jpg```.* (Be sure to include the hyphen as a prefix)
+
+        > ```assets/people/Jacqueline-du-Pre/-headshot.jpg```
+
+1. Thumbnail: Thumbnails are smaller versions of their headshot images. They are used in the program pages.
+
+    1. *[Create one](#adjusting-images)* from their headshot image.
+
+    1. *Move the image file* to the folder, and *rename it to ```-thumbnail.jpg```.* (Be sure to include the hyphen as a prefix)
+
+        > ```assets/people/Jacqueline-du-Pre/-thumbnail.jpg```
+
+1. If the faculty has a visual portfolio, *move those image files* to the folder.
+
+    > ```
+    > assets/people/Jacqueline-du-Pre/41 large.jpg
+    > assets/people/Jacqueline-du-Pre/DSC09713.jpg
+    > ```
+
+    1. Make sure each of those images are *[properly sized](#adjusting-images).*
+
+    1. Optionally, *rename* the files if that makes it easier for you to reference them in a later step.
+
+    1. Reference the filenames in the front matter under ```portfolio``` in order.
+
+        > ```
+        > ---
+        > portfolio:
+        >     - 41 large.jpg
+        >     - DSC09713.jpg
+        >     ...
+        > ---
+        > ```
+
+## How do I add a new person to the staff?
+
+Add a new entry, in order, in ```_data/staff.yaml```.
+
+## How do I link a faculty to a festival program?
+
+Add the faculty to a session in the program by using their faculty slug. List the faculty in order.
+
+> ```
+> ---
+> sessions:
+>     -   session-name: ...
+>         faculty:
+>             -   Person-1
+>             -   Jacqueline-du-Pre
+>             -   Person-2
+>         associate-faculty:
+>             -   Person-3
+>             -   Person-4
+> ---
+> ```
+
+More details are in ```_faculty/_template.md```.
+
+## How do I link a faculty to the staff page?
+
+Details are in ```_data/staff.yaml```.
