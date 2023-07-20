@@ -9,7 +9,7 @@ The website understands that a person is either a member of **faculty** or **sta
 |Staff member|```_data/staff.yaml```|
 |Headshot of a person|```assets/people/[person-slug]/-headshot.jpg```|
 |Thumbnail of person's headshot|```assets/people/[person-slug]/-thumbnail.jpg```|
-|Folder for images of faculty's visual portfolio|```assets/people/[faculty-slug]/```|
+|Folder for images of faculty's visual portfolio|```assets/people/[person-slug]/```|
 
 # Help me!
 
@@ -20,7 +20,7 @@ The website understands that a person is either a member of **faculty** or **sta
 
 ## How do I add a new member of the faculty?
 
-1. First, *determine the* **faculty slug**, which is how they are referenced elsewhere on the site. To do this:
+1. First, *determine the* **person slug**, which is how they are referenced elsewhere on the site. To do this:
 
     |Rule|Example|
     |-|-|
