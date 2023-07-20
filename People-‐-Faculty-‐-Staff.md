@@ -1,5 +1,5 @@
 
-The website knows people as either **faculty** or **staff**. Faculty members can be staff.
+The website understands that a person is either a member of **faculty** or **staff**. Faculty members can be staff.
 
 # Quick Guide
 
@@ -7,9 +7,9 @@ The website knows people as either **faculty** or **staff**. Faculty members can
 |-|-|
 |Faculty member|```_faculty/```|
 |Staff member|```_data/staff.yaml```|
-|Headshots of people|```assets/people/```|
-|Headshots of faculty with visual portfolios|```assets/people/[faculty-slug]/```|
-|Images for visual portfolios|```assets/people/[faculty-slug]/```|
+|Headshot of a person|```assets/people/[person-slug]/-headshot.jpg```|
+|Thumbnail of person's headshot|```assets/people/[person-slug]/-thumbnail.jpg```|
+|Folder for images of faculty's visual portfolio|```assets/people/[faculty-slug]/```|
 
 # Help me!
 
@@ -47,7 +47,7 @@ The website knows people as either **faculty** or **staff**. Faculty members can
 
         > ```assets/people/Jacqueline-du-Pre/-headshot.jpg```
 
-1. Thumbnail: Thumbnails are smaller versions of their headshot images. They are used in the program pages.
+1. Thumbnail: The thumbnail image is a smaller version of a person's headshot image. They are used whenever they are mentioned elsewhere on the website.
 
     1. *[Create one](#adjusting-images)* from their headshot image.
 
