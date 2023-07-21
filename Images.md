@@ -1,10 +1,10 @@
-Images used on the site need to have a few characteristics:
+Images used on the site need to have a few characteristics. Every image that is included the site must be checked for these.
 
 1. **They need to be an appropriate file size.** The largest image files served on this website should be no more than 500 kilobytes (KB), and most of them have even smaller limits. Professional headshots can get up to several megabytes (MB). This is a problem especially for users on spotty WiFi networks or on limited data plans on their phones. Users expect web pages to load quickly, and including images with large file size can contribute to slow load times, especially if there are many of them on a page. (An example on this website is whenever you are showing a list of faculty, or a visual portfolio.)
 
 2. **They need to have appropriate pixel dimensions.** Images that come from a digital camera, or professional headshots, often have really large pixel dimensions (~ 3000 x 2000 pixels). While this is appropriate for print, this is way more than is needed for display on a phone or laptop.
 
-Every image that is included the site must be checked for these.
+A minor exception: sometimes an image is the appropriate file size, but still has large pixel dimensions. In this case, it's fine to use the original image, though it's probably still a good idea to resize it down to make an even smaller-sized file.
 
 # Quick Guide
 
@@ -44,7 +44,7 @@ Make sure the image's pixel dimensions and file size are appropriate.
     * If the image is a headshot, it should be no larger than 300 KB.
     * If the image is for a faculty's visual portfolio, it should be no larger than 500 KB.
 
-1. If the file size is too large, [resize it]().
+1. If the file size is too large, [resize it](#how-do-i-resize-an-image-or-create-a-thumbnail-from-a-headshot).
 
 ### Check pixel dimensions
 
@@ -72,7 +72,7 @@ Make sure the image's pixel dimensions and file size are appropriate.
     * If you are creating a thumbnail from a headshot, the headshot image is very likely larger than 300 x 300. If it isn't, consider asking the person for a higher-quality headshot.
     * If the image is for a faculty's visual portfolio, neither width nor height should be larger than 2000 pixels.
 
-1. If the pixel dimensions are too large, [resize it](). If you are creating a thumbnail from a headshot, follow the same steps.
+1. If the pixel dimensions are too large, [resize it](#how-do-i-resize-an-image-or-create-a-thumbnail-from-a-headshot). If you are creating a thumbnail from a headshot, the steps are similar. All of this is explained below.
 
 ## How do I resize an image, or create a thumbnail from a headshot?
 
@@ -86,19 +86,23 @@ If you are familiar with Preview on macOS, or Photoshop, feel free to use those 
 
 ### Create the web-ready headshot
 
-1. If the size of the image is less than 350 KB, you can use the original image instead, and do not need to execute the rest of the steps here.
-
 1. Scroll down and make sure the following properties have the right parameters assigned:
 
     * Aspect Ratio: Free-form
     * Resize Dimensions:
-        - If Height > Width, type "1000". Width will be calculated automatically.
-        - If Width > Height, type "750". Height will be calculated automatically.
+        1. If Width < 750 and Height < 1000, leave both parameters alone. Otherwise proceed to the next steps.
+        1. If Height > Width and Height > 1000, type "1000". Width will be calculated automatically. Skip the next step.
+        1. At this point, Width > Height and Width > 750. Type "750". Height will be calculated automatically.
     * Resample: Magic Kernel
     * Export As: "JPG - JPEG Image"
     * File Name: "-headshot"
 
+<img width="800" alt="Screenshot 2023-07-21 at 10 53 31 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/1974c95f-ba60-457c-b0e0-b7f184f624ce">
+<img width="800" alt="Screenshot 2023-07-21 at 10 54 13 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/5dee7926-fa5c-47ed-82f9-4957620ec91d">
+
 1. Click "Download"
+
+<img width="800" alt="Screenshot 2023-07-21 at 10 57 00 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/45b3f0e0-cbea-409a-9bef-2b2c3da1315f">
 
 1. A preview is shown. In the upper left corner click "Download" (again). The download starts.
 
@@ -108,9 +112,13 @@ If you are familiar with Preview on macOS, or Photoshop, feel free to use those 
 
 1. Set the Aspect Ratio to Square.
 
-2. A preview of the thumbnail shows a selection rectangle in the shape of a square. Adjust the selection rectangle it so that the head takes up about a quarter of the square's area, and the shoulders are included. Even if you drag the handles to that the selection doesn't look like a square, the website snaps the selection to be square.
+2. A preview of the thumbnail shows a selection rectangle in the shape of a square. Adjust the selection rectangle it so that the head takes up about a third of the square's area, and the shoulders are included. Even if you drag the handles to that the selection doesn't look like a square, the website snaps the selection to be square.
+
+<img width="800" alt="Screenshot 2023-07-21 at 10 59 19 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/8cb976d4-4d31-494b-8d7d-c5fbd08dfa96">
 
 3. In the Resize Image section look at Resize Dimensions. If the dimensions listed are less than 300 x 300, move on to the next step. Otherwise, set the Width to "300". Height will follow suit.
+
+<img width="800" alt="Screenshot 2023-07-21 at 10 59 32 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/2f59a7cb-0463-4cfd-abff-9d742e8c4cc4">
 
 4. Make sure the following properties have the right parameters assigned:
 
@@ -121,3 +129,5 @@ If you are familiar with Preview on macOS, or Photoshop, feel free to use those 
 1. Click "Download"
 
 1. A preview is shown. In the upper left corner click "Download" (again). The download starts.
+
+<img width="800" alt="Screenshot 2023-07-21 at 10 59 39 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/9065d6a6-88e4-43b1-b692-d1dec7459000">
