@@ -100,11 +100,13 @@ If you are familiar with Preview on macOS, or Photoshop, feel free to use those 
 <img width="800" alt="Screenshot 2023-07-21 at 10 53 31 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/1974c95f-ba60-457c-b0e0-b7f184f624ce">
 <img width="800" alt="Screenshot 2023-07-21 at 10 54 13 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/5dee7926-fa5c-47ed-82f9-4957620ec91d">
 
-1. Click "Download"
+1. Click "Download".
 
 <img width="800" alt="Screenshot 2023-07-21 at 10 57 00 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/45b3f0e0-cbea-409a-9bef-2b2c3da1315f">
 
 1. A preview is shown. In the upper left corner click "Download" (again). The download starts.
+
+    Though this happens rarely, it is possible that the reduced headshot image is still larger than the recommended 300 KB limit. It's ok to go ahead and use the file anyway. A few images going over the limit is ok; we just don't want most of them that way.
 
 1. In the upper left corner click the back arrow. Move on to creating the thumbnail.
 
