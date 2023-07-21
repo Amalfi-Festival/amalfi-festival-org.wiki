@@ -14,7 +14,10 @@ A minor exception: sometimes an image is the appropriate file size, but still ha
 |Thumbnail of person's headshot|```assets/people/[person-slug]/-thumbnail.jpg```|300px x 300px|40KB max|
 |Folder for images of faculty's visual portfolio|```assets/people/[person-slug]/```|For each image: 2000px max for width or height|500KB max|
 
-Online tool to resize images: https://redketchup.io/image-resizer
+Online tools
+
+* Resize headshot images and create thumbnails: https://redketchup.io/image-resizer
+* Compress visual portfolio images: https://tinyjpg.com
 
 # Help me!
 
@@ -133,3 +136,19 @@ If you are familiar with Preview on macOS, or Photoshop, feel free to use those 
 1. A preview is shown. In the upper left corner click "Download" (again). The download starts.
 
 <img width="800" alt="Screenshot 2023-07-21 at 10 59 39 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/9065d6a6-88e4-43b1-b692-d1dec7459000">
+
+### How do I prepare web-ready versions of an artist's visual portfolio?
+
+For a visual portfolio, each image should have large pixel dimensions, yet have a small file size. To do this, I recommend using [tinyJPG](https://tinyjpg.com).
+
+The website will take the uploaded images and compress them down. Sometimes the compression is too much and you may see visual artifacts when you zoom into the picture. In this case, talk to Jon Lee about next steps.
+
+1. Point your web browser to [tinyJPG](https://tinyjpg.com).
+
+1. Drag-and-drop all of the visual portfolio files into the page. Below I'm taking as an example David Daniels' original files.
+
+<img width="1577" alt="Screenshot 2023-07-21 at 11 24 56 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/cdd26d2b-b80e-4d08-bc13-fb04d0d55cd4">
+
+1. Once the site has finished compressing the files, click on download. They will appear in a folder. Place them in the appropriate folder.
+
+<img width="981" alt="Screenshot 2023-07-21 at 11 25 27 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/55717a49-7cce-411f-b1f7-c6304a64190a">
