@@ -137,7 +137,7 @@ If you are familiar with Preview on macOS, or Photoshop, feel free to use those 
 
 <img width="800" alt="Screenshot 2023-07-21 at 10 59 39 AM" src="https://github.com/Amalfi-Festival/amalfi-festival-org/assets/83742/9065d6a6-88e4-43b1-b692-d1dec7459000">
 
-### How do I prepare web-ready versions of an artist's visual portfolio?
+## How do I prepare web-ready versions of an artist's visual portfolio?
 
 For a visual portfolio, each image should have large pixel dimensions, yet have a small file size. To do this, I recommend using [tinyJPG](https://tinyjpg.com).
 
