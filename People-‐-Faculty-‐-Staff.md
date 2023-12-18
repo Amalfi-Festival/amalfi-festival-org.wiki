@@ -28,13 +28,13 @@ The website understands that a person is either a member of **faculty** or **sta
     |Remove accents.| → ```Jacqueline du Pre```|
     |Replace all spaces with hyphens.| → ```Jacqueline-du-Pre``` |
 
-1. Either *make a copy* of ```_faculty/_template.md``` or another faculty's file in a similar program. For example, if the new faculty is in the piano program, copy an existing piano faculty's file.
+1. Either *make a copy* of ```_faculty/_TEMPLATE.md``` or another faculty's file in a similar program. For example, if the new faculty is in the piano program, copy an existing piano faculty's file.
 
 1. *Rename the file* with the faculty slug. Make sure it ends with the ```.md``` extension.
 
     > ```_faculty/Jacqueline-du-Pre.md```
 
-1. *Edit and replace all of the relevant fields.* For more information look at ```_faculty/template.md```. Some fields reference images, discussed below.
+1. *Edit and replace all of the relevant fields.* For more information look at ```_faculty/_TEMPLATE.md```. Some fields reference images, discussed below.
 1. *Create a new folder* inside ```assets/people/``` named with the faculty slug.
 
     > ```assets/people/Jacqueline-du-Pre/```
