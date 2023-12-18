@@ -30,16 +30,16 @@ The website understands that a person is either a member of **faculty** or **sta
 
 1. Either *make a copy* of ```_faculty/_TEMPLATE.md``` or another faculty's file in a similar program. For example, if the new faculty is in the piano program, copy an existing piano faculty's file.
 
-1. *Rename the file* with the faculty slug. Make sure it ends with the ```.md``` extension.
+1. *Rename the file* with the faculty slug. Check capitalization. Make sure it ends with the ```.md``` extension.
 
     > ```_faculty/Jacqueline-du-Pre.md```
 
-1. *Edit and replace all of the relevant fields.* For more information look at ```_faculty/_TEMPLATE.md```. Some fields reference images, discussed below.
-1. *Create a new folder* inside ```assets/people/``` named with the faculty slug.
+1. *Fill in the data of the relevant fields in the front matter, and add the bio.* For more information look at ```_faculty/_TEMPLATE.md```. If there is no data for a specific field, remove that entire line. I suggest also removing lines that are blank or are only comments (the first character of the line starts with ```#```). Some fields reference images, discussed below.
+1. *Create a new folder* inside ```assets/people/``` named with the faculty slug. Check capitalization.
 
     > ```assets/people/Jacqueline-du-Pre/```
 
-1. The **headshot image** is used on the person's bio page. Add it to the folder:
+1. *Add their* **headshot image** to their folder. The headshot is used on the person's bio page:
 
     1. Make sure the headshot image is *[properly sized](#adjusting-images).*
 
@@ -47,7 +47,7 @@ The website understands that a person is either a member of **faculty** or **sta
 
         > ```assets/people/Jacqueline-du-Pre/-headshot.jpg```
 
-1. The **thumbnail image** is a smaller version of a person's headshot image. They are used whenever they are mentioned elsewhere on the website. Add it to the folder:
+1. *Add their* **thumbnail image** to their folder. The thumbnail is used whenever they are mentioned elsewhere on the website:
 
     1. *[Create one](#adjusting-images)* from their headshot image.
 
