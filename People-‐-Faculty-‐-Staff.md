@@ -5,7 +5,7 @@ The website understands that a person is either a member of **faculty** or **sta
 
 |Item|Location|
 |-|-|
-|Faculty member|```_faculty/```|
+|Bio of faculty, instructor, or staff|```_people/```|
 |Staff member|```_data/staff.yaml```|
 |Headshot of a person|```assets/people/[person-slug]/-headshot.jpg```|
 |Thumbnail of person's headshot|```assets/people/[person-slug]/-thumbnail.jpg```|
@@ -28,13 +28,13 @@ The website understands that a person is either a member of **faculty** or **sta
     |Remove accents.| → ```Jacqueline du Pre```|
     |Replace all spaces with hyphens.| → ```Jacqueline-du-Pre``` |
 
-1. Either *make a copy* of ```_faculty/_TEMPLATE.md``` or another faculty's file in a similar program. For example, if the new faculty is in the piano program, copy an existing piano faculty's file.
+1. Either *make a copy* of ```_people/_TEMPLATE.md``` or another faculty's file in a similar program. For example, if the new faculty is in the piano program, copy an existing piano faculty's file.
 
 1. *Rename the file* with the faculty slug. Check capitalization. Make sure it ends with the ```.md``` extension.
 
-    > ```_faculty/Jacqueline-du-Pre.md```
+    > ```_people/Jacqueline-du-Pre.md```
 
-1. *Fill in the data of the relevant fields in the front matter, and add the bio.* For more information look at ```_faculty/_TEMPLATE.md```. If there is no data for a specific field, remove that entire line. I suggest also removing lines that are blank or are only comments (the first character of the line starts with ```#```). Some fields reference images, discussed below.
+1. *Fill in the data of the relevant fields in the front matter, and add the bio.* For more information look at ```_people/_TEMPLATE.md```. If there is no data for a specific field, remove that entire line. I suggest also removing lines that are blank or are only comments (the first character of the line starts with ```#```). Some fields reference images, discussed below.
 1. *Create a new folder* inside ```assets/people/``` named with the faculty slug. Check capitalization.
 
     > ```assets/people/Jacqueline-du-Pre/```
@@ -99,7 +99,7 @@ Add the faculty to a session in the program by using their faculty slug. List th
 > ---
 > ```
 
-More details are in ```_faculty/_template.md```.
+More details are in ```_people/_template.md```.
 
 ## How do I link a faculty to the staff page?
 
